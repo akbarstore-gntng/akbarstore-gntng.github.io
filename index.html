@@ -104,8 +104,8 @@ body.terang #tombolMode{background:#fff}
 #popupSholat{display:none;position:fixed;top:16px;left:50%;transform:translateX(-50%);width:340px;max-width:calc(100vw - 28px);background:#003cff;color:#fff;border:3px solid #00c3ff;border-radius:18px;padding:16px;z-index:1001;box-shadow:0 0 30px #008cff;text-align:center}
 #popupSholat b{font-size:20px}
 #popupSholat button{margin-top:12px;background:#fff;color:#003cff;width:100%}
-#ai{display:none;position:fixed;right:14px;bottom:96px;width:340px;max-width:calc(100vw - 28px);z-index:998;background:rgba(0,10,40,.97);border:2px solid #00c3ff;border-radius:18px;padding:14px;text-align:left;box-shadow:0 0 28px rgba(0,140,255,.7);color:#fff}
-body.terang #ai{background:#fff;color:#001a4d}
+#ai{display:none;position:fixed;right:14px;bottom:96px;width:340px;max-width:calc(100vw - 28px);z-index:998;background:linear-gradient(rgba(0,10,40,.78),rgba(0,10,40,.88)),url('https://cdn.imagetourls.com/uploads/tyImg/kiToSTos.jpg') center/cover no-repeat;border:2px solid #00c3ff;border-radius:18px;padding:14px;text-align:left;box-shadow:0 0 28px rgba(0,140,255,.7);color:#fff}
+body.terang #ai{background:linear-gradient(rgba(255,255,255,.78),rgba(255,255,255,.88)),url('https://cdn.imagetourls.com/uploads/tyImg/kiToSTos.jpg') center/cover no-repeat;color:#001a4d}
 .aiAtas{display:flex;align-items:center;gap:10px;margin-bottom:10px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
 .aiAtas:active{cursor:grabbing}
 .aiAtas img{width:46px;height:46px;object-fit:cover;border-radius:50%;border:2px solid #00c3ff;pointer-events:none}
@@ -133,7 +133,6 @@ body.terang .menuAI button{background:#e0f2fe;color:#001a4d}
 <div id="persen">MEMUAT 0%</div>
 <div id="statusLoading">Menyiapkan...</div>
 </div>
-
 <div id="popupSaluran">
 <div class="kotakSaluran">
 <div id="bintangSaluran"></div>
@@ -145,30 +144,24 @@ body.terang .menuAI button{background:#e0f2fe;color:#001a4d}
 <button class="nantiSaja" onclick="tutupPopupSaluran()">Nanti saja</button>
 </div>
 </div>
-
 <div id="popupSholat">
 <div style="font-size:42px">🕌</div>
 <b id="popupJudul">Waktu Sholat</b>
 <div id="popupIsi" style="margin-top:6px"></div>
 <button onclick="tutupPopupSholat()">Siap, Sholat Dulu 🤲</button>
 </div>
-
 <button id="tombolMode" onclick="gantiMode()">☀️</button>
-
 <div class="profilWrap" id="profilWrap">
 <img class="profil" src="https://i.postimg.cc/6TsZN3tg/Spanduk-Anime-B4RZZZT-Biru-Es.png">
 </div>
-
 <h1>B4rzzzt STOR3</h1>
 <p class="sub">Jual Akun Game Terpercaya, Proses Cepat!</p>
 <div id="statusToko" class="buka"><span class="titik">🟢</span> BUKA • 24 JAM</div>
 <div class="jamBox"><div id="waktu">00:00:00 WIB</div><div id="tanggal">Memuat tanggal...</div></div>
-
 <div class="basmala">
 <div class="arab">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
 <div class="arti">Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang</div>
 </div>
-
 <div class="sholatBox">
 <h2>🕌 JADWAL SHOLAT</h2>
 <div id="kotaSholat">Wilayah Cirebon, Jawa Barat • 🔔 Notif otomatis aktif</div>
@@ -183,7 +176,6 @@ body.terang .menuAI button{background:#e0f2fe;color:#001a4d}
 <div class="waktuSholat" id="box-Isya"><div class="nama">🌃 Isya</div><div class="jam" id="jam-Isya">--:--</div></div>
 </div>
 </div>
-
 <div class="grid">
 <div class="kotak"><h2>🔥 Free Fire</h2><p>Akun FF siap main</p><div class="harga">Tanya Harga</div><a class="order" href="https://wa.me/6285196369148?text=Halo,%20saya%20mau%20beli%20Akun%20Free%20Fire">Order WA</a></div>
 <div class="kotak"><h2>⚔️ Mobile Legends</h2><p>Akun ML siap main</p><div class="harga">Tanya Harga</div><a class="order" href="https://wa.me/6285196369148?text=Halo,%20saya%20mau%20beli%20Akun%20Mobile%20Legends">Order WA</a></div>
@@ -197,14 +189,12 @@ body.terang .menuAI button{background:#e0f2fe;color:#001a4d}
 <div class="kotak"><h2>⭐ Testimoni transaksi</h2><p>Bukti transaksi B4rzzzt STOR3</p><a class="testimoni" href="https://whatsapp.com/channel/0029VbE0cy73rZZeAbL0B63R">Lihat Testimoni</a></div>
 </div>
 <footer>© <span id="tahun"></span> B4rzzzt STOR3 • Buka 24 Jam</footer>
-
 <button id="tombolAI" onclick="bukaAI()">
 <span class="label">🤖 Tanya AI • geser aku</span>
 <span id="badgeAI">1</span>
 <img src="https://i.postimg.cc/6TsZN3tg/Spanduk-Anime-B4RZZZT-Biru-Es.png">
 <span class="online"></span>
 </button>
-
 <div id="ai">
 <div class="aiAtas" id="aiAtas"><img src="https://i.postimg.cc/6TsZN3tg/Spanduk-Anime-B4RZZZT-Biru-Es.png">
 <div><b>AI B4rzzzt STOR3</b><span>● Online, siap bantu</span><small>↕️ Geser dari sini buat mindahin</small></div>
@@ -222,442 +212,5 @@ body.terang .menuAI button{background:#e0f2fe;color:#001a4d}
 <div id="chat"><div class="pesan bot">Halo! Gue AI B4rzzzt STOR3 🤖<br>Lagi nyari akun apa? FF, ML, Roblox, atau Football League 2027?</div></div>
 <div class="aiInput"><input id="tanya" placeholder="Ketik di sini..." onkeydown="if(event.key=='Enter')jawabAI()"><button onclick="jawabAI()">Kirim</button></div>
 </div>
-
 <script>
-(function(){
-var tempat=document.getElementById("bintangSaluran");
-var bentuk=["✦","★","✧","⋆","✨"];
-for(var i=0;i<40;i++){
-var b=document.createElement("span");
-b.className="bintangPopup";
-b.innerHTML=bentuk[Math.floor(Math.random()*bentuk.length)];
-b.style.left=(Math.random()*96)+"%";
-b.style.top=(Math.random()*92)+"%";
-b.style.fontSize=(9+Math.random()*17)+"px";
-b.style.animationDelay=(Math.random()*2)+"s";
-b.style.animationDuration=(1.2+Math.random()*1.8)+"s";
-tempat.appendChild(b);
-}
-})();
-function tutupPopupSaluran(){
-document.getElementById("popupSaluran").style.display="none";
-}
-setTimeout(function(){
-document.getElementById("popupSaluran").style.display="flex";
-},3700);
-
-(function(){
-var wrap=document.getElementById("profilWrap");
-var bentuk=["✦","★","✧","⋆","✨"];
-for(var i=0;i<45;i++){
-var b=document.createElement("span");
-b.className="bintang";
-b.innerHTML=bentuk[Math.floor(Math.random()*bentuk.length)];
-b.style.left=(Math.random()*96)+"%";
-b.style.top=(Math.random()*88)+"%";
-b.style.fontSize=(10+Math.random()*18)+"px";
-b.style.animationDelay=(Math.random()*2)+"s";
-b.style.animationDuration=(1.2+Math.random()*1.8)+"s";
-wrap.appendChild(b);
-}
-for(var j=0;j<3;j++){
-var jatuh=document.createElement("span");
-jatuh.className="bintangJatuh";
-jatuh.innerHTML="★";
-jatuh.style.left=(55+j*16)+"%";
-jatuh.style.top="2px";
-jatuh.style.animationDelay=(j*1.4)+"s";
-wrap.appendChild(jatuh);
-}
-})();
-
-var jadwalSholat=[],notifAktif=true;localStorage.setItem("notifSholat","1");
-function menitDari(jam){var a=jam.split(":");return parseInt(a[0])*60+parseInt(a[1]);}
-function jamDariMenit(m){m=((m%1440)+1440)%1440;var j=Math.floor(m/60),n=m%60;return (j<10?"0":"")+j+":"+(n<10?"0":"")+n;}
-function sekarangWIB(){return new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Jakarta"}));}
-function tampilSholat(t){
-var subuh=t.Fajr.slice(0,5),terbit=t.Sunrise.slice(0,5),dhuhur=t.Dhuhr.slice(0,5),ashar=t.Asr.slice(0,5),magrib=t.Maghrib.slice(0,5),isya=t.Isha.slice(0,5);
-var dhuha=jamDariMenit(menitDari(terbit)+20);
-var malam=(menitDari(subuh)+1440)-menitDari(magrib);
-var tahajud=jamDariMenit(menitDari(magrib)+Math.floor(malam*2/3));
-jadwalSholat=[
-{nama:"Tahajud",jam:tahajud,ikon:"🌙"},{nama:"Subuh",jam:subuh,ikon:"🌅"},{nama:"Dhuha",jam:dhuha,ikon:"☀️"},
-{nama:"Dhuhur",jam:dhuhur,ikon:"🌤️"},{nama:"Ashar",jam:ashar,ikon:"⛅"},{nama:"Magrib",jam:magrib,ikon:"🌇"},{nama:"Isya",jam:isya,ikon:"🌃"}
-];
-for(var i=0;i<jadwalSholat.length;i++)document.getElementById("jam-"+jadwalSholat[i].nama).innerHTML=jadwalSholat[i].jam;
-updateSholatBerikutnya();cekNotifSholat();
-}
-function berikutnyaSholat(){
-var now=sekarangWIB(),sekarang=now.getHours()*60+now.getMinutes();
-var urut=jadwalSholat.slice().sort(function(a,b){return menitDari(a.jam)-menitDari(b.jam);});
-for(var i=0;i<urut.length;i++)if(menitDari(urut[i].jam)>sekarang)return urut[i];
-return urut[0];
-}
-function updateSholatBerikutnya(){
-if(!jadwalSholat.length)return;
-var berikut=berikutnyaSholat(),now=sekarangWIB(),sekarang=now.getHours()*60+now.getMinutes();
-for(var j=0;j<jadwalSholat.length;j++)document.getElementById("box-"+jadwalSholat[j].nama).classList.remove("aktif");
-document.getElementById("box-"+berikut.nama).classList.add("aktif");
-var selisih=menitDari(berikut.jam)-sekarang;if(selisih<=0)selisih+=1440;
-document.getElementById("sholatBerikutnya").innerHTML="🕌 Berikutnya: "+berikut.nama+" jam "+berikut.jam+" WIB<br><small>"+Math.floor(selisih/60)+" jam "+(selisih%60)+" menit lagi</small>";
-}
-function bunyiNotif(){
-try{
-var audio=new (window.AudioContext||window.webkitAudioContext)();
-[0,.35,.7].forEach(function(t){
-var o=audio.createOscillator(),g=audio.createGain();
-o.frequency.value=880;o.type="sine";o.connect(g);g.connect(audio.destination);
-g.gain.setValueAtTime(.25,audio.currentTime+t);
-g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+t+.3);
-o.start(audio.currentTime+t);o.stop(audio.currentTime+t+.3);
-});
-}catch(e){}
-if(navigator.vibrate)navigator.vibrate([300,150,300,150,500]);
-}
-function kirimNotifSholat(sholat){
-var pesan="Sudah masuk waktu "+sholat.nama+" jam "+sholat.jam+" WIB. Yuk sholat dulu 🤲";
-document.getElementById("badgeAI").style.display="block";
-document.getElementById("tombolAI").classList.add("adaNotif");
-document.getElementById("popupJudul").innerHTML="🕌 Waktu "+sholat.nama;
-document.getElementById("popupIsi").innerHTML=pesan;
-document.getElementById("popupSholat").style.display="block";
-bot("🕌 <b>Waktu "+sholat.nama+" sudah masuk!</b><br>"+pesan);
-bunyiNotif();
-if("Notification" in window&&Notification.permission=="granted"){
-new Notification("🕌 Waktu "+sholat.nama,{body:pesan,icon:"https://i.postimg.cc/6TsZN3tg/Spanduk-Anime-B4RZZZT-Biru-Es.png"});
-}
-}
-function cekNotifSholat(){
-if(!jadwalSholat.length)return;
-updateSholatBerikutnya();
-var now=sekarangWIB();
-var jamSekarang=jamDariMenit(now.getHours()*60+now.getMinutes());
-var tanggal=now.getFullYear()+"-"+(now.getMonth()+1)+"-"+now.getDate();
-for(var i=0;i<jadwalSholat.length;i++){
-if(jadwalSholat[i].jam==jamSekarang){
-var kunci="notif-"+tanggal+"-"+jadwalSholat[i].nama;
-if(localStorage.getItem(kunci)!="1"){
-localStorage.setItem(kunci,"1");
-kirimNotifSholat(jadwalSholat[i]);
-}
-}
-}
-}
-function tutupPopupSholat(){
-document.getElementById("popupSholat").style.display="none";
-document.getElementById("badgeAI").style.display="none";
-document.getElementById("tombolAI").classList.remove("adaNotif");
-}
-function nyalakanNotif(){
-notifAktif=true;localStorage.setItem("notifSholat","1");
-document.getElementById("btnNotif").innerHTML="🔔 Notif Sholat Aktif";
-bunyiNotif();
-bot("🔔 Notif sholat udah aktif otomatis 🕌<br><small>Webnya jangan ditutup ya, biar pas waktunya langsung bunyi.</small>");
-}
-document.addEventListener("click",function(){
-if("Notification" in window&&Notification.permission=="default")Notification.requestPermission();
-},{once:true});
-fetch("https://api.aladhan.com/v1/timingsByCity?city=Cirebon&country=Indonesia&method=20")
-.then(function(r){return r.json();})
-.then(function(d){tampilSholat(d.data.timings);})
-.catch(function(){tampilSholat({Fajr:"04:15",Sunrise:"05:35",Dhuhr:"11:45",Asr:"15:05",Maghrib:"18:00",Isha:"19:15"});});
-setInterval(cekNotifSholat,1000);
-
-function updateJam(){
-var now=new Date();
-document.getElementById('waktu').innerHTML=new Intl.DateTimeFormat('id-ID',{timeZone:'Asia/Jakarta',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).format(now).replace(/\./g,':')+' WIB';
-document.getElementById('tanggal').innerHTML=new Intl.DateTimeFormat('id-ID',{timeZone:'Asia/Jakarta',weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(now);
-document.getElementById('tahun').innerHTML=new Intl.DateTimeFormat('id-ID',{timeZone:'Asia/Jakarta',year:'numeric'}).format(now);
-}
-updateJam();setInterval(updateJam,1000);
-var p=0,kata=["Menyiapkan akun game...","Memuat Football League 2027...","Memuat jadwal sholat...","Hampir siap..."];
-var jalan=setInterval(function(){p+=5;if(p>100)p=100;
-document.getElementById("persen").innerHTML="MEMUAT "+p+"%";
-document.getElementById("statusLoading").innerHTML=kata[Math.min(3,Math.floor(p/28))];
-if(p>=100)clearInterval(jalan);},150);
-function gantiMode(){document.body.classList.toggle("terang");document.getElementById("tombolMode").innerHTML=document.body.classList.contains("terang")?"🌙":"☀️";}
-
-var baruGeser=false;
-function jepit(nilai,min,maks){return Math.max(min,Math.min(maks,nilai));}
-function posisikanPanelAI(){
-var tombol=document.getElementById("tombolAI"),panel=document.getElementById("ai");
-if(panel.style.display!="block")return;
-var r=tombol.getBoundingClientRect(),lebar=panel.offsetWidth,tinggi=panel.offsetHeight;
-var kiri=jepit(r.left+r.width-lebar,8,window.innerWidth-lebar-8);
-var atas=r.top-tinggi-12;
-if(atas<8)atas=r.bottom+12;
-atas=jepit(atas,8,Math.max(8,window.innerHeight-tinggi-8));
-panel.style.left=kiri+"px";panel.style.top=atas+"px";
-panel.style.right="auto";panel.style.bottom="auto";
-}
-function aturPosisiTombol(x,y,simpan){
-var tombol=document.getElementById("tombolAI");
-x=jepit(x,4,window.innerWidth-72);
-y=jepit(y,4,window.innerHeight-72);
-tombol.style.left=x+"px";tombol.style.top=y+"px";
-tombol.style.right="auto";tombol.style.bottom="auto";
-if(x<window.innerWidth/2)tombol.classList.add("labelKanan");
-else tombol.classList.remove("labelKanan");
-if(simpan){localStorage.setItem("posisiAIX",x);localStorage.setItem("posisiAIY",y);}
-posisikanPanelAI();
-}
-function bukaAI(){
-if(baruGeser){baruGeser=false;return;}
-var a=document.getElementById("ai");
-a.style.display=a.style.display=="block"?"none":"block";
-document.getElementById("badgeAI").style.display="none";
-document.getElementById("tombolAI").classList.remove("adaNotif");
-posisikanPanelAI();
-}
-(function(){
-var tombol=document.getElementById("tombolAI");
-var simpanX=localStorage.getItem("posisiAIX"),simpanY=localStorage.getItem("posisiAIY");
-if(simpanX!==null&&simpanY!==null)aturPosisiTombol(parseFloat(simpanX),parseFloat(simpanY),false);
-var mulaiX=0,mulaiY=0,awalX=0,awalY=0,sedangGeser=false,bergerak=false;
-tombol.addEventListener("pointerdown",function(e){
-sedangGeser=true;bergerak=false;
-mulaiX=e.clientX;mulaiY=e.clientY;
-var r=tombol.getBoundingClientRect();awalX=r.left;awalY=r.top;
-tombol.setPointerCapture(e.pointerId);
-});
-tombol.addEventListener("pointermove",function(e){
-if(!sedangGeser)return;
-var dx=e.clientX-mulaiX,dy=e.clientY-mulaiY;
-if(Math.abs(dx)+Math.abs(dy)>8){bergerak=true;tombol.classList.add("digeser");}
-if(bergerak)aturPosisiTombol(awalX+dx,awalY+dy,false);
-});
-function selesaiGeser(e){
-if(!sedangGeser)return;
-sedangGeser=false;tombol.classList.remove("digeser");
-if(bergerak){
-baruGeser=true;
-var r=tombol.getBoundingClientRect();
-aturPosisiTombol(r.left,r.top,true);
-setTimeout(function(){baruGeser=false;},250);
-}
-}
-tombol.addEventListener("pointerup",selesaiGeser);
-tombol.addEventListener("pointercancel",selesaiGeser);
-
-var atas=document.getElementById("aiAtas"),panel=document.getElementById("ai");
-var pMulaiX=0,pMulaiY=0,pAwalX=0,pAwalY=0,pGeser=false;
-atas.addEventListener("pointerdown",function(e){
-if(e.target.id=="tutupAI")return;
-pGeser=true;pMulaiX=e.clientX;pMulaiY=e.clientY;
-var r=panel.getBoundingClientRect();pAwalX=r.left;pAwalY=r.top;
-atas.setPointerCapture(e.pointerId);
-});
-atas.addEventListener("pointermove",function(e){
-if(!pGeser)return;
-var x=jepit(pAwalX+e.clientX-pMulaiX,4,window.innerWidth-panel.offsetWidth-4);
-var y=jepit(pAwalY+e.clientY-pMulaiY,4,window.innerHeight-panel.offsetHeight-4);
-panel.style.left=x+"px";panel.style.top=y+"px";
-panel.style.right="auto";panel.style.bottom="auto";
-});
-atas.addEventListener("pointerup",function(){pGeser=false;});
-atas.addEventListener("pointercancel",function(){pGeser=false;});
-
-window.addEventListener("resize",function(){
-var r=tombol.getBoundingClientRect();
-aturPosisiTombol(r.left,r.top,false);
-});
-})();
-
-var mode="",nama1="",angkaRahasia=0,percobaan=0,skorKamu=0,skorAI=0;
-var topik="",gameTerakhir="",sholatTerakhir="";
-var dataGame={
-ff:{nama:"Free Fire",ikon:"🔥",link:"https://wa.me/6285196369148?text=Halo,%20saya%20mau%20beli%20Akun%20Free%20Fire"},
-ml:{nama:"Mobile Legends",ikon:"⚔️",link:"https://wa.me/6285196369148?text=Halo,%20saya%20mau%20beli%20Akun%20Mobile%20Legends"},
-roblox:{nama:"Roblox",ikon:"🧱",link:"https://wa.me/6285196369148?text=Halo,%20saya%20mau%20beli%20Akun%20Roblox"},
-football:{nama:"Football League 2027",ikon:"⚽",link:"https://wa.me/6285196369148?text=Halo,%20saya%20mau%20beli%20Akun%20Football%20League%202027"}
-};
-function bot(t){var c=document.getElementById("chat");c.innerHTML+='<div class="pesan bot">'+t+"</div>";c.scrollTop=c.scrollHeight;}
-function user(t){var c=document.getElementById("chat");c.innerHTML+='<div class="pesan user">'+t+"</div>";c.scrollTop=c.scrollHeight;}
-function acak(a){return a[Math.floor(Math.random()*a.length)];}
-function persenDari(teks){var n=0;for(var i=0;i<teks.length;i++)n+=teks.charCodeAt(i)*(i+3);return n%101;}
-function ada(q,daftar){for(var i=0;i<daftar.length;i++)if(q.indexOf(daftar[i])>=0)return true;return false;}
-function deteksiGame(q){
-if(ada(q,["football","bola","2027","fl27"]))return "football";
-if(ada(q,["roblox","roblok","robloks"]))return "roblox";
-if(ada(q,["mobile legend","mobile legends","mlbb"," ml ","ml ","akun ml"]))return "ml";
-if(ada(q,["free fire","freefire"," ff ","ff ","akun ff","epep"]))return "ff";
-if(q=="ff")return "ff";if(q=="ml")return "ml";
-return "";
-}
-function jawabGame(kode,pertanyaan){
-var g=dataGame[kode];gameTerakhir=kode;topik="game";
-if(ada(pertanyaan,["harga","berapa","brp","duit","ribu","rb "]))
-bot(g.ikon+" Harga akun <b>"+g.nama+"</b> beda-beda tergantung spek akunnya.<br>Tanya harga yang ready hari ini ke admin ya: <a href='"+g.link+"'>Chat WA Admin</a><br>Mau sekalian lihat testimoninya dulu?");
-else if(ada(pertanyaan,["order","beli","cara","gimana","gmna","checkout"]))
-bot("Cara order akun <b>"+g.nama+"</b> "+g.ikon+"<br>1. Pencet link ini: <a href='"+g.link+"'>Order "+g.nama+" via WA</a><br>2. Bilang mau akun yang kayak gimana<br>3. Admin kasih stok + harganya");
-else if(ada(pertanyaan,["aman","percaya","tipu","scam","riper","ripper"]))
-bot("Buat akun <b>"+g.nama+"</b>, cek dulu buktinya di ⭐ <a href='https://whatsapp.com/channel/0029VbE0cy73rZZeAbL0B63R'>Testimoni transaksi</a> ya, biar yakin.");
-else
-bot(g.ikon+" Akun <b>"+g.nama+"</b> ready, siap main.<br>Mau tanya <b>harga</b>, <b>stok</b>, atau langsung <b>order</b>?");
-}
-function tampilJadwalAI(){
-mode="";topik="sholat";user("🕌 Jadwal Sholat");
-if(!jadwalSholat.length){bot("Jadwalnya lagi dimuat, tunggu sebentar ya 🕌");return;}
-var berikut=berikutnyaSholat(),teks="🕌 <b>Jadwal Sholat Cirebon Hari Ini</b><br><br>";
-for(var i=0;i<jadwalSholat.length;i++)teks+=jadwalSholat[i].ikon+" "+jadwalSholat[i].nama+": <b>"+jadwalSholat[i].jam+" WIB</b>"+(jadwalSholat[i].nama==berikut.nama?" 👈 berikutnya":"")+"<br>";
-teks+="<br>🔔 Notifnya aktif otomatis. Mau nanya jam sholat yang mana?";
-bot(teks);
-}
-function jawabSholatSatu(nama){
-topik="sholat";sholatTerakhir=nama;
-if(!jadwalSholat.length){bot("Jadwalnya lagi dimuat, tunggu sebentar ya 🕌");return;}
-for(var i=0;i<jadwalSholat.length;i++){
-if(jadwalSholat[i].nama.toLowerCase()==nama){
-bot(jadwalSholat[i].ikon+" <b>"+jadwalSholat[i].nama+"</b> hari ini jam <b>"+jadwalSholat[i].jam+" WIB</b> di Cirebon.<br>Mau lihat jadwal lengkapnya?");
-return;
-}
-}
-}
-function pantun(){mode="";topik="pantun";user("😂 Pantun");bot(acak(["Jalan-jalan ke kota Blitar,<br>pulangnya beli pepaya.<br>Kalo kamu lagi lapar,<br>jangan lupa makan ya 😂","Beli bakso di pinggir jalan,<br>makannya sambil ketawa.<br>Daripada mikirin mantan,<br>mending push rank aja 🎮"])+"<br><br>Mau pantun lagi? Bilang aja <b>lagi</b> 😂");}
-function gombal(){mode="";topik="gombal";user("💘 Gombal");bot(acak(["Kamu tau bedanya kamu sama bintang? Bintang di langit, kamu di hati aku 💘","Kalo senyummu itu wifi, aku mau connect terus tanpa password 😍"])+"<br><br>Mau gombal lagi? Bilang aja <b>lagi</b> 💘");}
-function mulaiCocok(){mode="cocok1";topik="cocok";user("💞 Cek Kecocokan");bot("Ketik <b>nama pertama</b> dulu ya 👇");}
-function mulaiHoki(){mode="hoki";topik="hoki";user("🔮 Cek Nama Hoki");bot("Ketik <b>nama kamu</b> 🔮");}
-function mulaiTebak(){mode="tebak";topik="tebak";angkaRahasia=Math.floor(Math.random()*100)+1;percobaan=0;user("🔢 Tebak Angka");bot("Angka <b>1 sampai 100</b>, tebak berapa?");}
-function mulaiSuit(){mode="suit";topik="suit";user("✂️ Batu Gunting Kertas");bot("Ketik: <b>batu</b>, <b>gunting</b>, atau <b>kertas</b><br>Skor — Kamu: "+skorKamu+" | AI: "+skorAI);}
-
-function jawabAI(){
-var i=document.getElementById("tanya"),asli=i.value.trim();
-var q=" "+asli.toLowerCase().replace(/[?!.,]/g," ")+" ";
-if(!asli)return;
-user(asli);i.value="";
-
-if(mode=="cocok1"){nama1=asli;mode="cocok2";bot("Oke <b>"+nama1+"</b>, sekarang nama keduanya 👇");return;}
-if(mode=="cocok2"){var pc=persenDari((nama1+asli).toLowerCase());mode="";bot("💞 <b>"+nama1+" ❤️ "+asli+"</b><br>Kecocokan: <b>"+pc+"%</b><br>Mau cek pasangan lain?");return;}
-if(mode=="hoki"){var ph=persenDari(asli.toLowerCase());mode="";bot("🔮 Nama <b>"+asli+"</b><br>Hoki: <b>"+ph+"%</b><br>Mau cek nama lain?");return;}
-if(mode=="tebak"){var t=parseInt(asli);if(isNaN(t)){bot("Itu bukan angka 😅 Ketik angka 1-100 ya.");return;}percobaan++;
-if(t<angkaRahasia)bot("Kekecilan ⬆️ Coba yang lebih gede dari "+t);
-else if(t>angkaRahasia)bot("Kegedean ⬇️ Coba yang lebih kecil dari "+t);
-else{mode="";bot("🎉 BENER! Angkanya <b>"+angkaRahasia+"</b>, "+percobaan+" kali nebak 🏆<br>Mau main lagi?");}
-return;}
-if(mode=="suit"){var pilihan=["batu","gunting","kertas"],pilihanKamu=q.trim();
-if(pilihan.indexOf(pilihanKamu)<0){bot("Pilih salah satu ya: <b>batu</b>, <b>gunting</b>, atau <b>kertas</b> ✂️");return;}
-var aiP=acak(pilihan),hasil=pilihanKamu==aiP?"Seri! 🤝":((pilihanKamu=="batu"&&aiP=="gunting")||(pilihanKamu=="gunting"&&aiP=="kertas")||(pilihanKamu=="kertas"&&aiP=="batu"))?"Kamu menang! 🎉":"AI menang! 😎";
-if(hasil.indexOf("Kamu")>=0)skorKamu++;if(hasil.indexOf("AI menang")>=0)skorAI++;
-bot("Kamu: "+pilihanKamu+"<br>AI: "+aiP+"<br><b>"+hasil+"</b><br>Skor — Kamu: "+skorKamu+" | AI: "+skorAI+"<br>Lanjut, pilih lagi 👇");return;}
-
-if(ada(q,[" lagi ","lagi dong","satu lagi","main lagi"])){
-if(topik=="pantun"){pantun();return;}
-if(topik=="gombal"){gombal();return;}
-if(topik=="tebak"){mulaiTebak();return;}
-if(topik=="cocok"){mulaiCocok();return;}
-if(topik=="hoki"){mulaiHoki();return;}
-}
-if(ada(q,["pantun"])){pantun();return;}
-if(ada(q,["gombal","rayu"])){gombal();return;}
-if(ada(q,["cocok","jodoh"])){mulaiCocok();return;}
-if(ada(q,["hoki","keberuntungan"])){mulaiHoki();return;}
-if(ada(q,["tebak angka","tebak"])){mulaiTebak();return;}
-if(ada(q,["suit","batu gunting"])){mulaiSuit();return;}
-if(ada(q,["notif","pengingat sholat"])){nyalakanNotif();return;}
-
-var namaSholat=["tahajud","subuh","dhuha","dhuhur","dzuhur","ashar","magrib","maghrib","isya"];
-for(var n=0;n<namaSholat.length;n++){
-if(q.indexOf(namaSholat[n])>=0){
-var namaAsli=namaSholat[n];
-if(namaAsli=="dzuhur")namaAsli="dhuhur";
-if(namaAsli=="maghrib")namaAsli="magrib";
-jawabSholatSatu(namaAsli);return;
-}
-}
-if(ada(q,["jadwal sholat","sholat jam","sholat berikutnya","sholat apa","waktu sholat"])){
-if(ada(q,["berikutnya","selanjutnya","abis ini","setelah ini"])&&jadwalSholat.length){
-topik="sholat";var b=berikutnyaSholat();
-bot("🕌 Sholat berikutnya <b>"+b.nama+"</b> jam <b>"+b.jam+" WIB</b>.");return;
-}
-tampilJadwalAI();return;
-}
-
-var game=deteksiGame(q);
-if(game){jawabGame(game,q);return;}
-
-if(ada(q,["testimoni","testi","bukti transaksi","bukti"])){
-topik="testimoni";
-bot("⭐ Ini <a href='https://whatsapp.com/channel/0029VbE0cy73rZZeAbL0B63R'>Testimoni transaksi</a> B4rzzzt STOR3.<br>Abis lihat, mau order akun apa?");return;
-}
-if(ada(q,["saluran","channel wa","info stok"])){
-topik="saluran";
-bot("📢 Saluran WA buat info stok terbaru: <a href='https://whatsapp.com/channel/0029Vb7FGqP2UPB9BOq38W1t'>Ikuti Saluran</a>");return;
-}
-if(ada(q,["gb wa","grup wa","grup jual beli"," gabung grup"])){
-topik="gb";
-bot("💬 GB WA-nya di sini: <a href='https://chat.whatsapp.com/EQfwRKmN5EuDKH2Nasjkoo?s=cl&p=a&iam=2'>Gabung GB WA</a>");return;
-}
-if(ada(q,["instagram"," ig "])){
-topik="ig";bot("📸 Instagram admin <b>@_4liakb4r</b>: <a href='https://www.instagram.com/_4liakb4r'>Follow di sini</a>");return;
-}
-if(ada(q,["tiktok","tik tok"])){
-topik="tiktok";bot("🎵 TikTok-nya <b>@_4liakb4rz</b>: <a href='https://www.tiktok.com/@_4liakb4rz?_r=1&_t=ZS-9CKf5u9Qz2b'>Follow di sini</a>");return;
-}
-if(ada(q,["telegram"," tele "])){
-topik="telegram";bot("✈️ Telegram <b>@b4rzzztstor3</b>: <a href='https://t.me/b4rzzztstor3'>Chat Telegram</a>");return;
-}
-if(ada(q,["jual apa","jualan apa","ada apa aja","menu","katalog","list akun","stok apa"])){
-topik="katalog";
-bot("Di B4rzzzt STOR3 ada:<br>🔥 Free Fire<br>⚔️ Mobile Legends<br>🧱 Roblox<br>⚽ Football League 2027<br><br>Kamu lagi nyari yang mana?");return;
-}
-if(ada(q,["buka jam","jam buka","tutup jam","masih buka","buka ga","buka gak"])){
-topik="jam";bot("🟢 Tokonya <b>buka 24 jam</b>, chat admin kapan aja bisa.");return;
-}
-if(ada(q,["bayar","pembayaran","dana","ovo","gopay","qris","transfer"])){
-topik="bayar";
-bot("Soal pembayaran, tanya langsung ke admin pas order ya, biar dikasih yang lagi aktif: <a href='https://wa.me/6285196369148'>Chat WA Admin</a>"+(gameTerakhir?"<br>Kamu tadi nanya akun <b>"+dataGame[gameTerakhir].nama+"</b> kan?":""));return;
-}
-if(ada(q,["aman ga","aman gak","aman kah","percaya","tipu","scam"])){
-topik="aman";
-bot("Cek dulu ⭐ <a href='https://whatsapp.com/channel/0029VbE0cy73rZZeAbL0B63R'>Testimoni transaksi</a>-nya ya.<br>Kamu mau order akun apa emangnya?");return;
-}
-if(ada(q,["nomor admin","no admin","wa admin","kontak","hubungi"])){
-topik="kontak";bot("📱 WA admin: <a href='https://wa.me/6285196369148'>0851-9636-9148</a><br>Mau tanya akun apa ke admin?");return;
-}
-
-if(ada(q,["harga","berapa","brp"])){
-if(gameTerakhir){jawabGame(gameTerakhir,q);return;}
-topik="harga";bot("Harga akun apa nih? 🔥 FF, ⚔️ ML, 🧱 Roblox, atau ⚽ Football League 2027?");return;
-}
-if(ada(q,["stok","ready","masih ada","ada ga","ada gak","tersedia"])){
-if(gameTerakhir){var g2=dataGame[gameTerakhir];
-bot(g2.ikon+" Stok akun <b>"+g2.nama+"</b> berubah terus, yang paling baru ada di 📢 <a href='https://whatsapp.com/channel/0029Vb7FGqP2UPB9BOq38W1t'>Saluran WA</a> atau tanya admin: <a href='"+g2.link+"'>Chat WA</a>");return;}
-topik="stok";bot("Stok akun apa yang kamu cari? FF, ML, Roblox, atau Football League 2027?");return;
-}
-if(ada(q,["order","beli","cara","gimana","gmna","linknya","mana link"])){
-if(gameTerakhir){jawabGame(gameTerakhir,"order");return;}
-if(topik=="testimoni"){bot("Abis lihat testimoni, mau order akun apa? FF, ML, Roblox, atau Football League 2027?");return;}
-topik="order";bot("Mau order akun apa dulu nih? FF, ML, Roblox, atau Football League 2027? Nanti gue kasih link ordernya.");return;
-}
-if(ada(q,["iya"," iyaa"," mau ","boleh","oke","ok ","gas","siap"])){
-if(gameTerakhir){jawabGame(gameTerakhir,"order");return;}
-if(topik=="sholat"){tampilJadwalAI();return;}
-bot("Siap 😊 Mau mulai dari mana? Lihat akun game atau jadwal sholat?");return;
-}
-if(ada(q,["makasih","terima kasih","thanks","thank you"])){
-bot("Sama-sama 😊"+(gameTerakhir?" Kalo jadi order akun <b>"+dataGame[gameTerakhir].nama+"</b>, tinggal pencet Order WA ya.":" Ada lagi yang mau ditanyain?"));return;
-}
-if(ada(q,["halo","hai","hei","assalamualaikum","bang","kak","min "])){
-bot("Halo juga! 👋 Lagi nyari akun apa? FF, ML, Roblox, atau Football League 2027?");return;
-}
-if(ada(q,["dadah","bye","sampai jumpa"])){
-bot("Dadah 👋 Makasih udah mampir di B4rzzzt STOR3!");return;
-}
-if(ada(q,["siapa kamu","kamu siapa","nama kamu"])){
-bot("Gue AI-nya <b>B4rzzzt STOR3</b> 🤖 Bantu jawab soal akun game, testimoni, sama jadwal sholat.");return;
-}
-if(ada(q,["jam berapa","sekarang jam"])){
-var now=sekarangWIB();
-bot("🕐 Sekarang jam <b>"+jamDariMenit(now.getHours()*60+now.getMinutes())+" WIB</b>.");return;
-}
-
-if(gameTerakhir)
-bot("Hmm, maksudnya soal akun <b>"+dataGame[gameTerakhir].nama+"</b> yang tadi, atau ganti topik? 😅<br>Coba tanya: <b>harga</b>, <b>stok</b>, atau <b>order</b>.");
-else if(topik=="sholat")
-bot("Maksudnya jadwal sholat yang mana? Tahajud, Subuh, Dhuha, Dhuhur, Ashar, Magrib, atau Isya? 🕌");
-else
-bot("Gue belum nangkep maksudnya 😅<br>Kamu lagi bahas akun game, testimoni, atau jadwal sholat?");
-}
-</script>
-</body>
-</html>
+(function(){var tempat=document.getElementById("bintangSaluran");var bentuk=["✦","★","✧","⋆","✨"];for(var i=0;i<40;i++){var b=document.createElement("span");b.className="bintangPopup";b.innerHTML=bentuk[Math.floor(M

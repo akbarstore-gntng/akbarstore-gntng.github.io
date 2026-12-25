@@ -41,7 +41,8 @@ body.terang{background:linear-gradient(135deg,#fff,#bfe3ff,#fff);background-size
 .kotakSaluran h2{position:relative;z-index:2;margin:14px 0 8px;font-size:27px;color:#fff;text-shadow:0 0 16px #008cff}
 .kotakSaluran p{position:relative;z-index:2;margin:0 4px 20px;color:#bfe3ff;font-size:15px;line-height:1.5}
 #tutupSaluran{position:absolute;top:12px;right:12px;z-index:3;width:42px;height:42px;padding:0;background:#001a4d;color:#00c3ff;border:2px solid #00c3ff;border-radius:12px;font-size:20px;box-shadow:0 0 16px rgba(0,195,255,.8)}
-.tombolSaluran{position:relative;z-index:2;display:block;background:linear-gradient(90deg,#003cff,#008cff,#00c3ff);color:#fff;text-decoration:none;font-weight:bold;font-size:17px;padding:16px 12px;border:3px solid #00c3ff;border-radius:14px;box-shadow:0 0 22px #008cff}
+.tombolSaluran{position:relative;z-index:2;display:flex;align-items:center;justify-content:center;gap:9px;background:linear-gradient(90deg,#003cff,#008cff,#00c3ff);color:#fff;text-decoration:none;font-weight:bold;font-size:17px;padding:16px 12px;border:3px solid #00c3ff;border-radius:14px;box-shadow:0 0 22px #008cff}
+.tombolSaluran img{width:22px;height:22px}
 .tombolSaluran:active{transform:scale(.97)}
 .nantiSaja{position:relative;z-index:2;margin-top:16px;background:none;color:#7cc7ff;font-size:15px;padding:6px 12px}
 .profilWrap{position:relative;width:100%;max-width:560px;height:152px;margin:0 auto;display:flex;align-items:center;justify-content:center;overflow:visible;z-index:2}
@@ -81,7 +82,9 @@ button{border:0;padding:10px 16px;border-radius:99px;background:#008cff;color:#f
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:520px;margin:14px auto 0;animation:muncul .7s;position:relative;z-index:2}
 .kotak{background:rgba(0,25,70,.9);border:1px solid #008cff;border-radius:14px;padding:14px 8px}
 body.terang .kotak{background:#fff}
-.kotak h2{font-size:16px;margin:0 0 6px}.kotak p{font-size:12px;margin:0 0 6px;opacity:.85}
+.kotak h2{font-size:16px;margin:0 0 6px;display:flex;align-items:center;justify-content:center;gap:7px}
+.kotak h2 img{width:20px;height:20px}
+.kotak p{font-size:12px;margin:0 0 6px;opacity:.85}
 .harga{color:#00c3ff;font-weight:bold;font-size:13px}
 .kotak a{display:inline-flex;align-items:center;gap:7px;margin-top:8px;color:#fff;text-decoration:none;padding:8px 13px;border-radius:99px;font-weight:bold;font-size:13px}
 .kotak a img{width:18px;height:18px}
@@ -141,7 +144,7 @@ body.terang .menuAI button{background:#e0f2fe;color:#001a4d}
 <div class="labelSaluran">SALURAN B4RZZZT STOR3</div>
 <h2>Ikuti saluran dulu</h2>
 <p>Gabung saluran WhatsApp resmi B4rzzzt STOR3 untuk info stok akun terbaru, testimoni, dan kabar terbaru.</p>
-<a class="tombolSaluran" href="https://whatsapp.com/channel/0029VbE0cy73rZZeAbL0B63R" target="_blank" onclick="tutupPopupSaluran()">Ikuti Saluran WhatsApp</a>
+<a class="tombolSaluran" href="https://whatsapp.com/channel/0029VbE0cy73rZZeAbL0B63R" target="_blank" onclick="tutupPopupSaluran()"><img src="https://cdn.simpleicons.org/whatsapp/white" alt="WhatsApp">Ikuti Saluran WhatsApp</a>
 <button class="nantiSaja" onclick="tutupPopupSaluran()">Nanti saja</button>
 </div>
 </div>
@@ -185,17 +188,17 @@ body.terang .menuAI button{background:#e0f2fe;color:#001a4d}
 </div>
 
 <div class="grid">
-<div class="kotak"><h2>🔥 Free Fire</h2><p>Akun FF siap main</p><div class="harga">Tanya Harga</div><a class="order" href="https://wa.me/6285196369148?text=Halo,%20saya%20mau%20beli%20Akun%20Free%20Fire">Order WA</a></div>
-<div class="kotak"><h2>⚔️ Mobile Legends</h2><p>Akun ML siap main</p><div class="harga">Tanya Harga</div><a class="order" href="https://wa.me/6285196369148?text=Halo,%20saya%20mau%20beli%20Akun%20Mobile%20Legends">Order WA</a></div>
-<div class="kotak"><h2>🧱 Roblox</h2><p>Akun Roblox siap main</p><div class="harga">Tanya Harga</div><a class="order" href="https://wa.me/6285196369148?text=Halo,%20saya%20mau%20beli%20Akun%20Roblox">Order WA</a></div>
-<div class="kotak"><h2>⚽ Football League 2027</h2><p>Akun Football League 2027 siap main</p><div class="harga">Tanya Harga</div><a class="order" href="https://wa.me/6285196369148?text=Halo,%20saya%20mau%20beli%20Akun%20Football%20League%202027">Order WA</a></div>
-<div class="kotak"><h2>📢 Saluran WA</h2><p>Info stok terbaru</p><a class="saluran" href="https://whatsapp.com/channel/0029Vb7FGqP2UPB9BOq38W1t">Ikuti</a></div>
-<div class="kotak"><h2>📸 Instagram</h2><p>@_4liakb4r</p><a class="ig" href="https://www.instagram.com/_4liakb4r">Follow</a></div>
-<div class="kotak"><h2>🎵 TikTok</h2><p>@_4liakb4rz</p><a class="tiktok" href="https://www.tiktok.com/@_4liakb4rz?_r=1&_t=ZS-9CKf5u9Qz2b">Follow</a></div>
-<div class="kotak"><h2>✈️ Telegram</h2><p>@b4rzzztstor3</p><a class="telegram" href="https://t.me/b4rzzztstor3"><img src="https://cdn.simpleicons.org/telegram/white" alt="Telegram">Chat Telegram</a></div>
-<div class="kotak"><h2>👥 Grup Telegram</h2><p>Gabung grup B4rzzzt STOR3</p><a class="telegram" href="https://t.me/+6cB8Nf0LCSA4NzRi"><img src="https://cdn.simpleicons.org/telegram/white" alt="Telegram">Gabung Grup</a></div>
-<div class="kotak"><h2>💬 GB WA</h2><p>Gabung grup jual beli</p><a class="gb" href="https://chat.whatsapp.com/EQfwRKmN5EuDKH2Nasjkoo?s=cl&p=a&iam=2">Gabung</a></div>
-<div class="kotak"><h2>⭐ Testimoni transaksi</h2><p>Bukti transaksi B4rzzzt STOR3</p><a class="testimoni" href="https://whatsapp.com/channel/0029VbE0cy73rZZeAbL0B63R">Lihat Testimoni</a></div>
+<div class="kotak"><h2>🔥 Free Fire</h2><p>Akun FF siap main</p><div class="harga">Tanya Harga</div><a class="order" href="https://wa.me/6285196369148?text=Halo,%20saya%20mau%20beli%20Akun%20Free%20Fire"><img src="https://cdn.simpleicons.org/whatsapp/white" alt="WhatsApp">Order WA</a></div>
+<div class="kotak"><h2>⚔️ Mobile Legends</h2><p>Akun ML siap main</p><div class="harga">Tanya Harga</div><a class="order" href="https://wa.me/6285196369148?text=Halo,%20saya%20mau%20beli%20Akun%20Mobile%20Legends"><img src="https://cdn.simpleicons.org/whatsapp/white" alt="WhatsApp">Order WA</a></div>
+<div class="kotak"><h2>🧱 Roblox</h2><p>Akun Roblox siap main</p><div class="harga">Tanya Harga</div><a class="order" href="https://wa.me/6285196369148?text=Halo,%20saya%20mau%20beli%20Akun%20Roblox"><img src="https://cdn.simpleicons.org/whatsapp/white" alt="WhatsApp">Order WA</a></div>
+<div class="kotak"><h2>⚽ Football League 2027</h2><p>Akun Football League 2027 siap main</p><div class="harga">Tanya Harga</div><a class="order" href="https://wa.me/6285196369148?text=Halo,%20saya%20mau%20beli%20Akun%20Football%20League%202027"><img src="https://cdn.simpleicons.org/whatsapp/white" alt="WhatsApp">Order WA</a></div>
+<div class="kotak"><h2><img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="WhatsApp">Saluran WA</h2><p>Info stok terbaru</p><a class="saluran" href="https://whatsapp.com/channel/0029Vb7FGqP2UPB9BOq38W1t"><img src="https://cdn.simpleicons.org/whatsapp/white" alt="WhatsApp">Ikuti</a></div>
+<div class="kotak"><h2><img src="https://cdn.simpleicons.org/instagram/ee2a7b" alt="Instagram">Instagram</h2><p>@_4liakb4r</p><a class="ig" href="https://www.instagram.com/_4liakb4r"><img src="https://cdn.simpleicons.org/instagram/white" alt="Instagram">Follow</a></div>
+<div class="kotak"><h2><img src="https://cdn.simpleicons.org/tiktok/white" alt="TikTok">TikTok</h2><p>@_4liakb4rz</p><a class="tiktok" href="https://www.tiktok.com/@_4liakb4rz?_r=1&_t=ZS-9CKf5u9Qz2b"><img src="https://cdn.simpleicons.org/tiktok/white" alt="TikTok">Follow</a></div>
+<div class="kotak"><h2><img src="https://cdn.simpleicons.org/telegram/229ED9" alt="Telegram">Telegram</h2><p>@b4rzzztstor3</p><a class="telegram" href="https://t.me/b4rzzztstor3"><img src="https://cdn.simpleicons.org/telegram/white" alt="Telegram">Chat Telegram</a></div>
+<div class="kotak"><h2><img src="https://cdn.simpleicons.org/telegram/229ED9" alt="Telegram">Grup Telegram</h2><p>Gabung grup B4rzzzt STOR3</p><a class="telegram" href="https://t.me/+6cB8Nf0LCSA4NzRi"><img src="https://cdn.simpleicons.org/telegram/white" alt="Telegram">Gabung Grup</a></div>
+<div class="kotak"><h2><img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="WhatsApp">GB WA</h2><p>Gabung grup jual beli</p><a class="gb" href="https://chat.whatsapp.com/EQfwRKmN5EuDKH2Nasjkoo?s=cl&p=a&iam=2"><img src="https://cdn.simpleicons.org/whatsapp/white" alt="WhatsApp">Gabung</a></div>
+<div class="kotak"><h2>⭐ Testimoni transaksi</h2><p>Bukti transaksi B4rzzzt STOR3</p><a class="testimoni" href="https://whatsapp.com/channel/0029VbE0cy73rZZeAbL0B63R"><img src="https://cdn.simpleicons.org/whatsapp/white" alt="WhatsApp">Lihat Testimoni</a></div>
 </div>
 <footer>© <span id="tahun"></span> B4rzzzt STOR3 • Buka 24 Jam</footer>
 

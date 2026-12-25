@@ -358,10 +358,11 @@ bot("🔔 Notif sholat udah aktif otomatis 🕌<br><small>Webnya jangan ditutup 
 document.addEventListener("click",function(){
 if("Notification" in window&&Notification.permission=="default")Notification.requestPermission();
 },{once:true});
+tampilSholat({Fajr:"04:15",Sunrise:"05:35",Dhuhr:"11:45",Asr:"15:05",Maghrib:"18:00",Isha:"19:15"});
 fetch("https://api.aladhan.com/v1/timingsByCity?city=Cirebon&country=Indonesia&method=20")
 .then(function(r){return r.json();})
 .then(function(d){tampilSholat(d.data.timings);})
-.catch(function(){tampilSholat({Fajr:"04:15",Sunrise:"05:35",Dhuhr:"11:45",Asr:"15:05",Maghrib:"18:00",Isha:"19:15"});});
+.catch(function(){});
 setInterval(cekNotifSholat,1000);
 
 function updateJam(){
@@ -610,4 +611,59 @@ topik="jam";bot("🟢 Tokonya <b>buka 24 jam</b>, chat admin kapan aja bisa.");r
 }
 if(ada(q,["bayar","pembayaran","dana","ovo","gopay","qris","transfer"])){
 topik="bayar";
-bot("Soal pembayaran, tanya langsung ke admin pas order ya,
+bot("Soal pembayaran, tanya langsung ke admin pas order ya, biar dikasih yang lagi aktif: <a href='https://wa.me/6285196369148'>Chat WA Admin</a>"+(gameTerakhir?"<br>Kamu tadi nanya akun <b>"+dataGame[gameTerakhir].nama+"</b> kan?":""));return;
+}
+if(ada(q,["aman ga","aman gak","aman kah","percaya","tipu","scam"])){
+topik="aman";
+bot("Cek dulu ⭐ <a href='https://whatsapp.com/channel/0029VbE0cy73rZZeAbL0B63R'>Testimoni transaksi</a>-nya ya.<br>Kamu mau order akun apa emangnya?");return;
+}
+if(ada(q,["nomor admin","no admin","wa admin","kontak","hubungi"])){
+topik="kontak";bot("📱 WA admin: <a href='https://wa.me/6285196369148'>0851-9636-9148</a><br>Mau tanya akun apa ke admin?");return;
+}
+
+if(ada(q,["harga","berapa","brp"])){
+if(gameTerakhir){jawabGame(gameTerakhir,q);return;}
+topik="harga";bot("Harga akun apa nih? 🔥 FF, ⚔️ ML, 🧱 Roblox, atau ⚽ Football League 2027?");return;
+}
+if(ada(q,["stok","ready","masih ada","ada ga","ada gak","tersedia"])){
+if(gameTerakhir){var g2=dataGame[gameTerakhir];
+bot(g2.ikon+" Stok akun <b>"+g2.nama+"</b> berubah terus, yang paling baru ada di 📢 <a href='https://whatsapp.com/channel/0029Vb7FGqP2UPB9BOq38W1t'>Saluran WA</a> atau tanya admin: <a href='"+g2.link+"'>Chat WA</a>");return;}
+topik="stok";bot("Stok akun apa yang kamu cari? FF, ML, Roblox, atau Football League 2027?");return;
+}
+if(ada(q,["order","beli","cara","gimana","gmna","linknya","mana link"])){
+if(gameTerakhir){jawabGame(gameTerakhir,"order");return;}
+if(topik=="testimoni"){bot("Abis lihat testimoni, mau order akun apa? FF, ML, Roblox, atau Football League 2027?");return;}
+topik="order";bot("Mau order akun apa dulu nih? FF, ML, Roblox, atau Football League 2027? Nanti gue kasih link ordernya.");return;
+}
+if(ada(q,["iya"," iyaa"," mau ","boleh","oke","ok ","gas","siap"])){
+if(gameTerakhir){jawabGame(gameTerakhir,"order");return;}
+if(topik=="sholat"){tampilJadwalAI();return;}
+bot("Siap 😊 Mau mulai dari mana? Lihat akun game atau jadwal sholat?");return;
+}
+if(ada(q,["makasih","terima kasih","thanks","thank you"])){
+bot("Sama-sama 😊"+(gameTerakhir?" Kalo jadi order akun <b>"+dataGame[gameTerakhir].nama+"</b>, tinggal pencet Order WA ya.":" Ada lagi yang mau ditanyain?"));return;
+}
+if(ada(q,["halo","hai","hei","assalamualaikum","bang","kak","min "])){
+bot("Halo juga! 👋 Lagi nyari akun apa? FF, ML, Roblox, atau Football League 2027?");return;
+}
+if(ada(q,["dadah","bye","sampai jumpa"])){
+bot("Dadah 👋 Makasih udah mampir di B4rzzzt STOR3!");return;
+}
+if(ada(q,["siapa kamu","kamu siapa","nama kamu"])){
+bot("Gue AI-nya <b>B4rzzzt STOR3</b> 🤖 Bantu jawab soal akun game, testimoni, sama jadwal sholat.");return;
+}
+if(ada(q,["jam berapa","sekarang jam"])){
+var now=sekarangWIB();
+bot("🕐 Sekarang jam <b>"+jamDariMenit(now.getHours()*60+now.getMinutes())+" WIB</b>.");return;
+}
+
+if(gameTerakhir)
+bot("Hmm, maksudnya soal akun <b>"+dataGame[gameTerakhir].nama+"</b> yang tadi, atau ganti topik? 😅<br>Coba tanya: <b>harga</b>, <b>stok</b>, atau <b>order</b>.");
+else if(topik=="sholat")
+bot("Maksudnya jadwal sholat yang mana? Tahajud, Subuh, Dhuha, Dhuhur, Ashar, Magrib, atau Isya? 🕌");
+else
+bot("Gue belum nangkep maksudnya 😅<br>Kamu lagi bahas akun game, testimoni, atau jadwal sholat?");
+}
+</script>
+</body>
+</html>

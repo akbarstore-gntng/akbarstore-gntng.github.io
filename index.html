@@ -19,7 +19,7 @@ body.terang{background:linear-gradient(135deg,#fff,#bfe3ff,#fff);background-size
 @keyframes notifGoyang{0%,100%{transform:rotate(0)}20%{transform:rotate(-12deg) scale(1.12)}40%{transform:rotate(12deg) scale(1.12)}60%{transform:rotate(-12deg) scale(1.12)}80%{transform:rotate(12deg) scale(1.12)}}
 @keyframes basmalaNyala{0%,100%{text-shadow:0 0 10px #008cff,0 0 24px rgba(0,195,255,.8)}50%{text-shadow:0 0 18px #00c3ff,0 0 42px rgba(0,195,255,1)}}
 @keyframes kelipBintang{0%,100%{opacity:.15;transform:scale(.5) rotate(0deg)}50%{opacity:1;transform:scale(1.35) rotate(45deg)}}
-@keyframes bintangJatuh{0%{transform:translate(0,0) rotate(0deg);opacity:0}10%{opacity:1}100%{transform:translate(-90px,55px) rotate(120deg);opacity:0}}
+@keyframes melayang{0%,100%{transform:translateY(0) rotate(-8deg);opacity:.55}50%{transform:translateY(-14px) rotate(8deg);opacity:1}}
 @keyframes popupMasuk{from{opacity:0;transform:scale(.85) translateY(30px)}to{opacity:1;transform:scale(1) translateY(0)}}
 #loading{position:fixed;inset:0;background:#000;background-image:linear-gradient(rgba(0,140,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(0,140,255,.12) 1px,transparent 1px);background-size:42px 42px;z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;animation:hilang 3.6s ease forwards}
 .ringWrap{position:relative;width:170px;height:170px;display:flex;align-items:center;justify-content:center}
@@ -44,11 +44,12 @@ body.terang{background:linear-gradient(135deg,#fff,#bfe3ff,#fff);background-size
 .tombolSaluran img{width:22px;height:22px}
 .tombolSaluran:active{transform:scale(.97)}
 .nantiSaja{position:relative;z-index:2;margin-top:16px;background:none;color:#7cc7ff;font-size:15px;padding:6px 12px}
-.profilWrap{position:relative;width:100%;max-width:560px;height:152px;margin:0 auto;display:flex;align-items:center;justify-content:center;overflow:visible;z-index:2}
-.bintang{position:absolute;color:#fff;text-shadow:0 0 8px #00c3ff,0 0 18px #008cff;pointer-events:none;animation:kelipBintang 1.8s ease-in-out infinite;line-height:1;z-index:1}
-body.terang .bintang{color:#008cff;text-shadow:0 0 8px #fff,0 0 16px #00c3ff}
-.bintangJatuh{position:absolute;color:#fff;font-size:20px;text-shadow:0 0 10px #00c3ff,0 0 24px #008cff;pointer-events:none;animation:bintangJatuh 3.5s ease-in infinite;z-index:1}
-body.terang .bintangJatuh{color:#003cff}
+.profilWrap{position:relative;width:100%;max-width:560px;height:170px;margin:0 auto;display:flex;align-items:center;justify-content:center;overflow:visible;z-index:2}
+.partikel{position:absolute;pointer-events:none;animation:melayang 3s ease-in-out infinite;line-height:1;z-index:1;filter:drop-shadow(0 0 8px #00c3ff) drop-shadow(0 0 18px #008cff)}
+.ringOrbit{position:absolute;width:138px;height:138px;border-radius:50%;border:3px solid rgba(0,140,255,.25);border-top-color:#00c3ff;border-right-color:#fff;box-shadow:0 0 22px rgba(0,195,255,.65);animation:muter 2.2s linear infinite;z-index:1;pointer-events:none}
+.ringOrbit2{position:absolute;width:162px;height:162px;border-radius:50%;border:2px dashed rgba(0,195,255,.65);animation:muter 7s linear infinite reverse;z-index:1;pointer-events:none}
+.ringOrbit2::before{content:"💎";position:absolute;top:-12px;left:50%;transform:translateX(-50%);font-size:20px;filter:drop-shadow(0 0 8px #00c3ff)}
+.ringOrbit2::after{content:"⚡";position:absolute;bottom:-10px;left:50%;transform:translateX(-50%);font-size:18px;filter:drop-shadow(0 0 8px #00c3ff)}
 .profil{width:110px;height:110px;object-fit:cover;border-radius:50%;border:4px solid #00c3ff;box-shadow:0 0 28px #008cff,0 0 55px rgba(0,195,255,.65);animation:muncul .7s;position:relative;z-index:2}
 .namaGrafiti{display:block;width:min(94vw,540px);height:auto;margin:8px auto 6px;border:3px solid #008cff;border-radius:16px;box-shadow:0 0 20px #008cff;position:relative;z-index:2}
 .sub{margin:8px 0 10px;color:#7cc7ff;font-size:14px;position:relative;z-index:2}
@@ -160,6 +161,8 @@ body.terang .menuAI button{background:#e0f2fe;color:#001a4d}
 </div>
 <button id="tombolMode" onclick="gantiMode()">☀️</button>
 <div class="profilWrap" id="profilWrap">
+<div class="ringOrbit2"></div>
+<div class="ringOrbit"></div>
 <img class="profil" src="https://i.postimg.cc/6TsZN3tg/Spanduk-Anime-B4RZZZT-Biru-Es.png">
 </div>
 <img class="namaGrafiti" src="https://cdn.imagetourls.com/uploads/tyImg/GPiXULJY.png" alt="4KB4R STOR3">
@@ -252,26 +255,29 @@ function tutupPopupSaluran(){document.getElementById("popupSaluran").style.displ
 setTimeout(function(){document.getElementById("popupSaluran").style.display="flex";},3700);
 (function(){
 var wrap=document.getElementById("profilWrap");
-var bentuk=["✦","★","✧","⋆","✨"];
-for(var i=0;i<45;i++){
+var posisi=[
+{isi:"⚡",kiri:"4%",atas:"12%",ukuran:28},
+{isi:"💎",kiri:"12%",atas:"58%",ukuran:24},
+{isi:"⚡",kiri:"20%",atas:"24%",ukuran:18},
+{isi:"💎",kiri:"24%",atas:"72%",ukuran:17},
+{isi:"⚡",kiri:"72%",atas:"68%",ukuran:18},
+{isi:"💎",kiri:"76%",atas:"18%",ukuran:24},
+{isi:"⚡",kiri:"86%",atas:"52%",ukuran:28},
+{isi:"💎",kiri:"91%",atas:"10%",ukuran:17},
+{isi:"◆",kiri:"8%",atas:"82%",ukuran:12},
+{isi:"◆",kiri:"88%",atas:"82%",ukuran:12}
+];
+for(var i=0;i<posisi.length;i++){
 var b=document.createElement("span");
-b.className="bintang";
-b.innerHTML=bentuk[Math.floor(Math.random()*bentuk.length)];
-b.style.left=(Math.random()*96)+"%";
-b.style.top=(Math.random()*88)+"%";
-b.style.fontSize=(10+Math.random()*18)+"px";
-b.style.animationDelay=(Math.random()*2)+"s";
-b.style.animationDuration=(1.2+Math.random()*1.8)+"s";
+b.className="partikel";
+b.innerHTML=posisi[i].isi;
+b.style.left=posisi[i].kiri;
+b.style.top=posisi[i].atas;
+b.style.fontSize=posisi[i].ukuran+"px";
+b.style.color="#00c3ff";
+b.style.animationDelay=(i*0.35)+"s";
+b.style.animationDuration=(2.4+(i%3)*0.6)+"s";
 wrap.appendChild(b);
-}
-for(var j=0;j<3;j++){
-var jatuh=document.createElement("span");
-jatuh.className="bintangJatuh";
-jatuh.innerHTML="★";
-jatuh.style.left=(55+j*16)+"%";
-jatuh.style.top="2px";
-jatuh.style.animationDelay=(j*1.4)+"s";
-wrap.appendChild(jatuh);
 }
 })();
 var jadwalSholat=[],notifAktif=true;localStorage.setItem("notifSholat","1");
